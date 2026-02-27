@@ -1,0 +1,6 @@
+Employee,Department,Sales Target,Sales Achieved,Customer Rating,Attendance %,Tasks Completed,Late Days,Incentive ₹,Last Month Sales,Projects Completed
+Akhil,Sales,100,85,4.2,95,40,2,5000,75,3
+Rahul,Sales,120,130,4.6,98,55,1,9000,110,5
+Sneha,Delivery,80,70,4.0,92,35,4,3000,60,2
+Kiran,Delivery,90,95,4.8,99,60,0,10000,85,6
+Priya,Sales,110,105,4.3,96,50,2,7000,95,4
